@@ -49,7 +49,6 @@ workflows:
         - certificate_url: $BLTD_APPLE_CERTIFICATE_URL_LIST
         - certificate_passphrase: $BLTD_APPLE_CERTIFICATE_PASSPHRASE_LIST
         - provisioning_profile_url: $BLTD_PROVISIONING_PROFILE_URL_LIST
-        - install_defaults: "no"
     - bundle::run_step_test: { }
 
   test_fallback_manual_signing:
